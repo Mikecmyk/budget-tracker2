@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Bungee&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Manufacturing+Consent&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <title>Home</title>
+    <script src="script.js"></script>
+    <style>
+        body {
+            font-family: "Libertinus Serif", serif;
+            background-color: linen;
+        }
+        h1  {
+            text-align: center;
+        }
+        p {
+            text-align: center;
+        }
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            width: 40%;
+            margin-top: 5%;
+        }
+        td, th, tr {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        table {
+            border-collapse: collapse;
+            width: 40%;
+            margin: auto;
+        }
+        </style>
+</head>
+<body>
+    <h1>BUDGET TRACKER</h1>
+    <p><i>This is a budget tracker table that helps you track your income and expenses</i></p>
+    <table id="income-table" style="color: hotpink; width: 40%;">
+        <caption style="font-weight: bolder; color: turquoise;">Income</caption>
+        <thead>
+            <tr>
+                <th>Transaction(ksh.)<input type="number" id="income-transaction" placeholder="Transaction"></th>
+                <th>Description<input type="text" id="income-description" placeholder="Description"></th>
+                <th>Amount(ksh.)<input type="number" id="income-amount" placeholder="Amount"></th>
+            </tr>
+        </thead>
+        <tbody id="income-body"></tbody>
+    </table>
+    <button onclick="addIncomeRow()" style="display: block; margin: 0 auto;">Add Income</button>
+    <table id="expense-table" style="color: hotpink;">
+        <caption style="font-weight: bolder; color: turquoise;">Expenses</caption>
+        <thead>
+            <tr>
+                <th>Transaction(ksh.)<input type="number" id="expense-transaction" placeholder="Transaction"></th>
+                <th>Description<input type="text" id="expense-description" placeholder="Description"></th>
+                <th>Amount(ksh.)<input type="number" id="expense-amount" placeholder="Amount"></th>
+            </tr>
+        </thead>
+        <tbody id="expense-body"></tbody>
+    </table>
+     <button onclick="addExpenseRow()" style="display: block; margin: 0 auto;">Add Expense</button>
+
+     <div id="summary" style="text-align: center; margin-top: 20px;">
+        <h2>Summary</h2>
+<div style="display: flex; gap: 30px; margin-top: 10px; text-align: center; justify-content: center;">
+  <div>
+    <strong>Total Income:</strong> 
+    <span id="total-income">0.00</span>
+  </div>
+  <div>
+    <strong>Total Expenses:</strong> 
+    <span id="total-expenses">0.00</span>
+  </div>
+  <div>
+    <strong>Current Balance:</strong> 
+    <span id="current-balance">0.00</span>
+  </div>
+</div>
+</body>
+</html>
